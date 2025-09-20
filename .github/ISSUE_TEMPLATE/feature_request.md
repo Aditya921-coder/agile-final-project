@@ -7,14 +7,14 @@ assignees: ''
 
 ---
 
-Feature : Need the ability to retrieve a product from the catalog.
+Feature : Need the ability to create a product in the catalog.
   As a Product Owner
-  I need the ability to retrieve a product from the catalog.
-  So that products remain organized and retrievable
+  I need the ability to create a product in the catalog.
+  So that the product catalog remains up-to-date
 
-  Scenario: A new product is retrieved
+  Scenario: A new product is to be added in the product catalog
     Given I am logged in my account
-    And I go in the products page
-    When i click on the search product button
-    Then the product should be shown in the catalog
-    And i should be able to see the product and its finer details
+    And I go to the products page
+    When I click on the add product button
+    Then the product should be added to the product catalog
+    And the product should be shown in the catalog
